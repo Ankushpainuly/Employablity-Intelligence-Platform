@@ -1,0 +1,43 @@
+# macOS
+.DS_Store
+
+# Python virtual environments
+.venv/
+venv/
+backend/.venv/
+
+# Python caches/bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+
+# Generated Files
+backend/uploads/*
+backend/chunks/*
+backend/vector_store/*
+backend/exports/*
+
+!backend/uploads/.gitkeep
+!backend/chunks/.gitkeep
+!backend/vector_store/.gitkeep
+!backend/exports/.gitkeep
+
+# Secrets / environment config
+.env
+.env.*
+*.env
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Build Files
+frontend/dist/
